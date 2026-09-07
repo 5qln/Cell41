@@ -293,3 +293,15 @@ title       = "Config — read the soft config"
 command     = ["/home/deploy/the-cell/rounds/R07-integration/authored/cellctl", "config"]
 contexts    = ["global"]
 description = "Read the soft config through the seam. Absent file reads the engine's declared defaults, honestly."
+
+# ── the lens pane: the fold (not the folded) ────────────────────────────
+# Added 2026-09-07 by hermes-amihai, attested by Amihai ("link the lens").
+# Read-only, no shell. Renders the formation trail as the FOLD — four desks,
+# four essences, one convergence, the return question — complementing the
+# podium's raw "THE TRAIL" (one event per line) with the meaningful view.
+[[panes]]
+id          = "lens"
+title       = "THE FOLD"
+command     = ["/home/deploy/the-cell/plugin/bin/cell-lens", "--interactive"]
+placement   = "split"
+description = "The formation trail rendered as the fold — four desks, four essences, one convergence, the return question. Read-only, no shell."
